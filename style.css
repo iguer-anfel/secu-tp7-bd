@@ -1,0 +1,97 @@
+table{
+border-collapse: collapse;
+width: 800px;
+}
+#container_summary{
+    display:flex;
+    justify-content:space-between;
+    width: 800px;
+    background-color:#eee;
+    padding:4px 8px;
+    box-sizing:border-box;
+    font-size:13px;
+}
+#container_summary p{
+    margin:0;
+}
+th, td{
+    border:1px solid black;
+    padding: 8px;
+
+}
+
+th{
+    background-color: rgb(70, 70, 201);
+    color: white;
+    text-align: center;
+}
+
+.col_number{
+    width: 60px;
+    text-align: center;
+}
+
+.col_text{
+    width: 250px;
+}
+
+td.col_text{
+    text-align: left;
+}
+
+.col_chkbox{
+    width: 60px;
+    text-align: center;
+}
+
+#table_container{
+    font-family: Calibri, sans-serif;  
+    display: flex;
+    flex-direction: column;                      
+    align-items: center;
+    gap: 10px;         
+}
+#form_container{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-family: calibri,sans-serif;
+}
+
+.form_group{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.form_label{
+    font-size: 13px;
+}
+
+.form_field{
+    width: 110px;
+}
+
+#container_btn{
+    width: 800px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+
+.btn-add, .btn-del, .btn-consol, .btn-edit, .btn-cancel{
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-add{ background-color: #00b300; }
+.btn-consol{ background-color: #c09000; }
+.btn-del{ background-color: red; }
+.btn-edit{ background-color: black; }
+.btn-cancel{ background-color: #777; }
+
